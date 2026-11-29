@@ -18,8 +18,6 @@ Ce tutoriel guide de l'installation de PocketBase au premier équipement créé 
 
 5. Ouvrir la console d'administration à l'adresse <http://127.0.0.1:8090/_/>.
 
-   ![Console d'administration de PocketBase](images/console-administration.png)
-
 ## Créer les collections
 
 ### Collection `equipment`
@@ -29,7 +27,7 @@ Ce tutoriel guide de l'installation de PocketBase au premier équipement créé 
 8. Définir les règles d'accès (voir [Règles d'accès](Regles-dacces)).
 9. Cliquer sur **Save**.
 
-   ![Collection equipment créée](images/collection-equipment.png)
+   ![Liste des équipements dans la console](images/equipement-list.png)
 
 ### Collection `loans`
 
@@ -38,7 +36,7 @@ Ce tutoriel guide de l'installation de PocketBase au premier équipement créé 
 12. Définir les règles d'accès.
 13. Cliquer sur **Save**.
 
-   ![Collection loans créée](images/collection-loans.png)
+   ![Liste des prêts dans la console](images/loans-list.png)
 
 ### Créer le premier équipement
 
@@ -46,7 +44,7 @@ Ce tutoriel guide de l'installation de PocketBase au premier équipement créé 
 15. Remplir : `name` = « Ordinateur portable Dell », `category` = « Informatique », `status` = « disponible ».
 16. Cliquer sur **Save**.
 
-   ![Premier équipement créé](images/premier-equipement.png)
+   ![Premier équipement créé](images/equipement-list.png)
 
 ### Créer le premier prêt
 
@@ -54,7 +52,7 @@ Ce tutoriel guide de l'installation de PocketBase au premier équipement créé 
 18. Choisir l'équipement, remplir `borrower` = « Jean Tremblay », `returned` = faux.
 19. Cliquer sur **Save**.
 
-   ![Premier prêt créé](images/premier-pret.png)
+   ![Premier prêt créé](images/loans-list.png)
 
 ## Vérification
 

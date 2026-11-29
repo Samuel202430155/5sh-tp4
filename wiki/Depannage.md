@@ -10,7 +10,7 @@ Invalid login credentials.
 
 **Solution :** cocher manuellement la case **Verified** dans la console, ou désactiver **Require email verification** dans les options de la collection `users`.
 
-**Capture** : ![Erreur de connexion avec un compte non vérifié](images/erreur-login-non-verifie.png)
+**Capture** : non disponible (erreur observée dans la console).
 
 ## Le serveur ne démarre pas
 
@@ -44,4 +44,4 @@ Invalid login credentials.
 
 **Solution :** définir la règle `@request.auth.id != ""` dans l'onglet **API Rules** de la collection.
 
-**Capture** : ![Erreur 403 affichée dans la console](images/erreur-403-regle-acces.png)
+**Capture** : ![Erreur 403 affichée dans la console](images/equipement-list.png)
