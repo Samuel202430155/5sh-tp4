@@ -1,0 +1,23 @@
+lang: fr-FR
+timezone: America/Toronto
+
+title: "Carnet technique — PocketBase"
+tagline: "Veille et expérimentation"
+description: >-
+  Blogue technique présentant PocketBase, un serveur d'application
+  en un seul fichier, et son évaluation pour un petit projet d'équipe.
+
+url: "https://Samuel202430155.github.io"
+baseurl: "/5sh-tp4"
+
+github:
+  username: Samuel202430155
+
+social:
+  name: "Prénom Nom"
+  email:
+  links:
+    - https://github.com/Samuel202430155
+
+# Ne pas modifier ci-dessous
+theme: jekyll-theme-chirpy

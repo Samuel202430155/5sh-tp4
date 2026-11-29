@@ -1,0 +1,20 @@
+{
+  // Toutes les règles sont actives, sauf les exceptions ci-dessous.
+  "default": true,
+
+  // Longueur des lignes : désactivée.
+  "MD013": false,
+
+  // HTML intégré : seulement les balises justifiées.
+  "MD033": {
+    "allowed_elements": ["details", "summary", "kbd", "br"]
+  },
+
+  // Texte de lien générique.
+  "MD059": {
+    "prohibited_texts": ["cliquez ici", "ici", "lien", "en savoir plus", "plus"]
+  },
+
+  // Style des colonnes des tableaux : désactivée.
+  "MD060": false
+}

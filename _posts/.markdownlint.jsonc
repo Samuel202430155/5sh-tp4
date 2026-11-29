@@ -1,0 +1,7 @@
+{
+  // Reprend la configuration de la racine du dépôt.
+  "extends": "../.markdownlint.jsonc",
+
+  // Blocs de code entourés de lignes vides : désactivée pour les articles.
+  "MD031": false
+}
