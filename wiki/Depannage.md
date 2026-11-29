@@ -15,10 +15,10 @@ Invalid login credentials.
 ## Le serveur ne démarre pas
 
 ```text
-<MESSAGE_COMPLET>
+Error: listen tcp 0.0.0.0:8090: bind: address already in use
 ```
 
-**Cause :** port déjà utilisé.
+**Cause :** un autre processus utilise déjà le port 8090.
 
 **Solution :** changer le port avec `--http`.
 
