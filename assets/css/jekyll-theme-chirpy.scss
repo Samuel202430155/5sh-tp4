@@ -1,9 +1,27 @@
 ---
 ---
 
-// Point de départ pour la personnalisation du thème Chirpy.
-// Modifiez les variables ci-dessous, puis ajoutez vos propres règles.
+@use 'abstracts/variables' with (
+  $theme: '{{ site.theme_mode }}'
+);
 
-$theme-color: #2e5c8a;
+/* prettier-ignore */
+@use 'main
+{%- if jekyll.environment == 'production' -%}
+  .bundle
+{%- endif -%}
+';
 
-@import "jekyll-theme-chirpy";
+/* Personnalisation du thème : couleur d'accent. */
+:root,
+[data-bs-theme='light'] {
+  --link-color: #2e5c8a;
+  --link-underline-color: #9db8d2;
+  --toc-highlight: #2e5c8a;
+}
+
+[data-bs-theme='dark'] {
+  --link-color: #7fb0d8;
+  --link-underline-color: #3d5f80;
+  --toc-highlight: #7fb0d8;
+}
