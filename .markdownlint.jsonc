@@ -16,5 +16,9 @@
   },
 
   // Style des colonnes des tableaux : désactivée.
-  "MD060": false
+  "MD060": false,
+
+  // Préfixe des listes numérotées : désactivée.
+  // Le cours demande de numéroter réellement les étapes (1, 2, 3...).
+  "MD029": false
 }

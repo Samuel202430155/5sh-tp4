@@ -28,16 +28,19 @@ erDiagram
 ## Description des collections
 
 ### `equipment`
+
 - `name` (texte, requis) : nom de l'équipement.
 - `category` (texte) : catégorie (ex. Informatique, Audiovisuel).
 - `status` (texte) : état (disponible, emprunté, maintenance).
 
 ### `loans`
+
 - `equipment` (relation → equipment, requis) : équipement emprunté.
 - `borrower` (texte, requis) : nom de l'emprunteur.
 - `returned` (bool) : indique si l'équipement a été retourné.
 
 ### `users`
+
 - Collection d'authentification intégrée à PocketBase.
 - `email`, `password`, `verified`, `name`.
 

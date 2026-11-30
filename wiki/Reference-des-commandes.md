@@ -11,6 +11,7 @@ Démarre le serveur HTTP.
 ```
 
 Options :
+
 - `--http=0.0.0.0:8090` : changer le port d'écoute (défaut : 8090).
 - `--dir=./pb_data` : spécifier le dossier de données.
 - `--migrationsDir=./pb_migrations` : spécifier le dossier des migrations.

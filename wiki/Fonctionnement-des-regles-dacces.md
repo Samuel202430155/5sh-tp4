@@ -7,6 +7,7 @@ PocketBase évalue la règle associée à l'opération demandée. Une règle vid
 ### Vérification par courriel
 
 Par défaut, PocketBase exige que le compte soit vérifié (`verified = true`) avant de permettre la connexion. Pour les tests en laboratoire, on peut :
+
 - désactiver **Require email verification** dans les options de la collection `users`, ou
 - cocher manuellement **Verified** lors de la création du compte.
 

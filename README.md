@@ -38,19 +38,26 @@ Ce dépôt documente PocketBase 0.40.6 pour le prêt d'équipement du laboratoir
 ## Démarrage rapide
 
 1. Cloner le dépôt :
+
    ```powershell
    git clone https://github.com/Samuel202430155/5sh-tp4.git
    ```
+
 2. Télécharger PocketBase 0.40.6 depuis la page des releases GitHub et l'extraire dans `pocketbase/`.
+
 3. Créer le super-utilisateur :
+
    ```powershell
    cd pocketbase
    .\pocketbase.exe superuser upsert admin@test.com <MOT_DE_PASSE>
    ```
+
 4. Démarrer le serveur :
+
    ```powershell
    .\pocketbase.exe serve
    ```
+
 5. Ouvrir la console à <http://127.0.0.1:8090/_/> et vérifier que les collections `equipment` et `loans` sont présentes.
 
 Voir le [tutoriel du wiki](https://github.com/Samuel202430155/5sh-tp4/wiki/Premiers-pas) pour les détails.
@@ -83,6 +90,7 @@ Les couleurs et les polices sont modifiées dans `assets/css/jekyll-theme-chirpy
 ## Contrôle qualité
 
 Deux workflows vérifient le dépôt à chaque `push` :
+
 - **Build and Deploy** (`pages-deploy.yml`) : construction du blogue et vérification des liens internes avec HTML-Proofer.
 - **Qualité de la documentation** (`qualite.yml`) : syntaxe avec markdownlint et liens avec lychee (README, articles, wiki).
 
