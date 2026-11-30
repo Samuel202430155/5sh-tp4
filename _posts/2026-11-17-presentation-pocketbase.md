@@ -23,10 +23,10 @@ flowchart LR
 
 ## Plan de la série
 
-1. [Présentation](/posts/presentation-pocketbase/) — cet article
-2. [Retour d'expérience](/posts/retour-experience-pocketbase/)
-3. [Règles d'accès](/posts/regles-acces-pocketbase/)
-4. [Comparaison](/posts/comparaison-pocketbase/)
-5. [Avis critique](/posts/avis-critique-pocketbase/)
+1. [Présentation]({{ site.baseurl }}/posts/presentation-pocketbase/) — cet article
+2. [Retour d'expérience]({{ site.baseurl }}/posts/retour-experience-pocketbase/)
+3. [Règles d'accès]({{ site.baseurl }}/posts/regles-acces-pocketbase/)
+4. [Comparaison]({{ site.baseurl }}/posts/comparaison-pocketbase/)
+5. [Avis critique]({{ site.baseurl }}/posts/avis-critique-pocketbase/)
 
 Voir le [wiki](https://github.com/Samuel202430155/5sh-tp4/wiki) et le [README](https://github.com/Samuel202430155/5sh-tp4).
