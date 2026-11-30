@@ -34,11 +34,19 @@ jobs:
         id: pages
         uses: actions/configure-pages@v4
 
-      - name: Build with Jekyll
-        uses: actions/jekyll-build-pages@v1
+      - name: Setup Ruby
+        uses: ruby/setup-ruby@v1
         with:
-          source: ./
-          destination: ./_site
+          ruby-version: 3.3
+          bundler-cache: false
+
+      - name: Install dependencies
+        run: gem install jekyll jekyll-theme-chirpy jekyll-archives jekyll-sitemap jekyll-feed jekyll-seo-tag
+
+      - name: Build site
+        run: jekyll build
+        env:
+          JEKYLL_ENV: production
 
       - name: Upload site artifact
         uses: actions/upload-pages-artifact@v3
