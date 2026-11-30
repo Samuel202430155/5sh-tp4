@@ -4,7 +4,7 @@ Ce wiki documente PocketBase, un serveur d'application en un seul fichier, dans 
 
 - Vous découvrez PocketBase : suivez les [Premiers pas](Premiers-pas).
 - Vous voulez accomplir une tâche : [Changer le port](Changer-le-port), [Vérifier les règles d'accès](Verifier-les-regles-dacces), [Sauvegarder et restaurer](Sauvegarder-et-restaurer), [Rendre le projet reproductible](Rendre-le-projet-reproductible).
-- Vous cherchez la valeur d'un paramètre : voyez la [Référence des commandes](Reference-des-commandes) et la [Référence de configuration](Reference-de-configuration).
+- Vous cherchez la valeur d'un paramètre : voyez la [Référence des commandes](Reference-des-commandes) et les [Règles d'accès](Regles-dacces).
 - Quelque chose ne fonctionne pas : allez au [Dépannage](Depannage).
 
 ## Version documentée
