@@ -14,7 +14,7 @@
 ';
 
 :root,
-[data-bs-theme='light'] {
+:root[data-bs-theme='light'] {
   --main-bg: #f7f5ef;
   --text-color: #1e293b;
   --heading-color: #1e293b;
@@ -35,7 +35,7 @@
   color: #9a3412;
 }
 
-[data-bs-theme='dark'] {
+:root[data-bs-theme='dark'] {
   --main-bg: #111827;
   --text-color: #f3f4f6;
   --heading-color: #f3f4f6;
