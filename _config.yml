@@ -40,7 +40,7 @@ theme_mode:
 
 cdn:
 
-avatar:
+avatar: /assets/img/pocketbase-logo.svg
 
 social_preview_image:
 
