@@ -38,7 +38,7 @@ jobs:
         run: gem install jekyll jekyll-theme-chirpy jekyll-archives jekyll-sitemap jekyll-feed jekyll-seo-tag
 
       - name: Build site
-        run: bundle exec jekyll build
+        run: jekyll build
         env:
           JEKYLL_ENV: production
 
