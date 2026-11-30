@@ -3,22 +3,20 @@
   "default": true,
 
   // Longueur des lignes : désactivée.
+  // Chaque paragraphe est écrit sur une seule ligne, et une commande ne peut pas être coupée.
   "MD013": false,
 
-  // HTML intégré : seulement les balises justifiées.
+  // HTML intégré : seulement les balises justifiées au document 10_20.5.
   "MD033": {
     "allowed_elements": ["details", "summary", "kbd", "br"]
   },
 
-  // Texte de lien générique.
+  // Texte de lien générique : la liste par défaut est en anglais.
   "MD059": {
     "prohibited_texts": ["cliquez ici", "ici", "lien", "en savoir plus", "plus"]
   },
 
   // Style des colonnes des tableaux : désactivée.
-  "MD060": false,
-
-  // Préfixe des listes numérotées : désactivée.
-  // Le cours demande de numéroter réellement les étapes (1, 2, 3...).
-  "MD029": false
+  // La convention du cours écrit la ligne de délimitation |---|---|, sans aligner les colonnes.
+  "MD060": false
 }
