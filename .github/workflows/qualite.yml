@@ -11,10 +11,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Récupérer le contenu du dépôt
-        uses: actions/checkout@v7
+        uses: actions/checkout@v4
 
       - name: Récupérer le wiki
-        uses: actions/checkout@v7
+        uses: actions/checkout@v4
         with:
           repository: ${{ github.repository }}.wiki
           path: wiki
@@ -32,10 +32,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Récupérer le contenu du dépôt
-        uses: actions/checkout@v7
+        uses: actions/checkout@v4
 
       - name: Récupérer le wiki
-        uses: actions/checkout@v7
+        uses: actions/checkout@v4
         with:
           repository: ${{ github.repository }}.wiki
           path: wiki
